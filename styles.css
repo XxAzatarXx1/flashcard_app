@@ -144,7 +144,7 @@ textarea:focus {
 
 .card {
     background-color: #fff;
-    box-shdow: 0 0.4em 1.2em rgba(28, 0, 80, 0.8);
+    box-shadow: 0 0.4em 1.2em rgba(28, 0, 80, 0.8);
 }
 
 .question-div, .answer-div {
@@ -198,8 +198,8 @@ hide {
 
 @media screen and (max-width: 800px) {
   .card-list-container {
-    grid-template-columns: 1fr 1fr
-    gap: 0.8em
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8em;
   }
 }
 
